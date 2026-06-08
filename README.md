@@ -92,3 +92,18 @@ The daily briefing runs automatically at the time set in `.env` (default: 8:00 A
 - `credentials.json` and `token.pickle` are excluded from git — each user needs their own
 - `.env` is excluded from git — never commit your API keys
 - The SQLite database (`email_agent.db`) is created automatically on first run
+
+
+
+
+
+<img width="1669" height="1229" alt="image" src="https://github.com/user-attachments/assets/c4f22999-19b6-40c0-baa0-a8f5980d4a30" />
+
+<img width="1859" height="1328" alt="image" src="https://github.com/user-attachments/assets/1779da18-12a7-449d-a678-bf818745d383" />
+
+<img width="854" height="650" alt="image" src="https://github.com/user-attachments/assets/1641e87d-0eca-4669-8742-39bd7ca9be0b" />
+
+
+
+
+
